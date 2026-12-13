@@ -24,12 +24,7 @@ Cloud & Infrastructure Engineer | AWS | Identity & Access | AI/ML
 
 ---
 
-# 🔨 Currently Building
 
-- An MLOps platform on AWS: model serving on ECS, Terraform, GitHub Actions CI/CD and monitoring
-- A retrieval-augmented generation (RAG) assistant over technical documentation, with an evaluation suite
-
----
 
 # 💼 Experience
 
